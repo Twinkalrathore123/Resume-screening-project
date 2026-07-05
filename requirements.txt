@@ -1,0 +1,13 @@
+fastapi
+uvicorn
+python-multipart
+pypdf
+scikit-learn
+pandas
+numpy
+joblib
+python-dotenv
+langchain-core
+langchain-mistralai
+streamlit
+requests
